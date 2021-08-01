@@ -33,7 +33,7 @@ Initiates the toolkit without starting the service
 
 TODO: Implement "all files by default" argument using argparse
 
-### Executes migration toolkit and initiates service
+### Executes migration toolkit and initiates Rest API service
 
 `sudo sh run.sh` 
 
@@ -41,7 +41,7 @@ TODO: Implement "all files by default" argument using argparse
 
 must be configured in the `Proto/api/protoapi/settings/dev.py` file by modifying the `DATABASES` variable
 
-## Access via RestAPI
+## Access via Rest API endpoint
 
 `curl -X 'GET' 'http://127.0.0.1:8000/protoapi/record'`
 
