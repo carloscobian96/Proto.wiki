@@ -1,0 +1,34 @@
+# Welcome to the Proto wiki!
+
+## Utilization:
+
+`sudo apt-get update`
+
+`sudo apt-get upgrade -y`
+
+`sudo apt-get install git -y`
+
+`sudo git clone https://github.com/carloscobian96/Proto.git`
+
+`cd Proto`
+
+## Installs dependencies. 
+TODO: Uncontainerized applications may cause configuration conflicts on standing systems.
+
+`sudo sh setup.sh`
+
+## Execute migration toolkit
+
+Initiates the toolkit without starting the service
+
+`sudo python3 Main.py` 
+
+
+## Executes migration toolkit and initiates service
+
+`sudo sh run.sh` 
+
+### Alternate database 
+
+must be configured in the api/protoapi/settings/dev.py file by changing the `DATABASES` variable
+
