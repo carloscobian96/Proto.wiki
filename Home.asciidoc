@@ -11,10 +11,6 @@
 
 `sudo git clone https://github.com/carloscobian96/Proto.git`
 
-or
-
-`sudo git clone https://github.com/carloscobian96/Proto.git --branch Python`
-
 `cd Proto`
 
 ### Installs dependencies for data migration. 
