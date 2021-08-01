@@ -1,6 +1,6 @@
 # Welcome to the Proto wiki!
 
-## Utilization:
+## File parsing Application Interface Utilization:
 
 `sudo apt-get update`
 
@@ -12,23 +12,25 @@
 
 `cd Proto`
 
-## Installs dependencies. 
+### Installs dependencies. 
 TODO: Uncontainerized applications may cause configuration conflicts on standing systems.
 
 `sudo sh setup.sh`
 
-## Execute migration toolkit
+### Execute migration toolkit
 
 Initiates the toolkit without starting the service
 
 `sudo python3 Main.py` 
 
 
-## Executes migration toolkit and initiates service
+### Executes migration toolkit and initiates service
 
 `sudo sh run.sh` 
 
-### Alternate database 
+#### Alternate database 
 
 must be configured in the api/protoapi/settings/dev.py file by changing the `DATABASES` variable
+
+## Access via RestAPI
 
